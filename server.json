@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tonymanh-dev/reactory",
+  "title": "Reactory",
+  "description": "Search 3,400+ vertical reaction clips (UGC video hooks) and get download links for your edits.",
+  "version": "1.0.0",
+  "websiteUrl": "https://reactory.lol/docs",
+  "icons": [
+    {
+      "src": "https://reactory.lol/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.reactory.lol/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: 'Bearer rk_…' with a Reactory API key from https://reactory.lol/app/api. Clients that support OAuth can sign in instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
