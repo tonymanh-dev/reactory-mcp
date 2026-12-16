@@ -1,0 +1,12 @@
+{
+  "name": "reactory",
+  "displayName": "Reactory",
+  "description": "Search 3,400+ vertical reaction clips (UGC video hooks) performed by AI characters, and get download links for your TikTok, Reels and Shorts edits.",
+  "version": "1.0.0",
+  "author": { "name": "Reactory", "email": "manhtv.peko@gmail.com", "url": "https://reactory.lol" },
+  "homepage": "https://reactory.lol",
+  "repository": "https://github.com/tonymanh-dev/reactory-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["video", "ugc", "reaction clips", "tiktok", "reels", "shorts", "content creation"]
+}

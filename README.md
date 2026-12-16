@@ -1,5 +1,7 @@
 # Reactory MCP server
 
+<img src="assets/logo.png" alt="Reactory" width="64" height="64">
+
 **Viral UGC reaction hooks, ready for any AI agent.**
 
 [Reactory](https://reactory.lol) is a library of 3,400+ short vertical (9:16) reaction clips (shocked, laughing, cringing, eye-rolling and more) performed by AI characters, for creators to open their TikTok, Reels and YouTube Shorts videos with.
@@ -11,7 +13,7 @@ The Reactory MCP server lets Claude, ChatGPT, Cursor, VS Code, Codex and any oth
 - **Registry name:** `io.github.tonymanh-dev/reactory` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.tonymanh-dev/reactory)
 - **Pricing:** previews are free with an account; a one-time purchase unlocks downloads of every clip ([pricing](https://reactory.lol/pricing))
 
-> This repository holds the setup docs and registry metadata. The server itself is hosted by Reactory.
+> This repository holds the setup docs, registry metadata and a Cursor plugin manifest (`.cursor-plugin/plugin.json`, `mcp.json`). The server itself is hosted by Reactory.
 
 ## Example prompts
 
